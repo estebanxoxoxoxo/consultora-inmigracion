@@ -21,7 +21,7 @@ En los textos puedes usar `{price}`, `{pack}`, `{combo}`, `{save}`, `{iprem}`, `
 
 ## Antes de publicar
 
-- [ ] `brand.name`: "Aterriza" es un nombre provisional
+- [ ] `brand.name`: "Tu llegada a Madrid" (se usa en logo, títulos, metadatos, footer y JSON-LD)
 - [ ] `siteUrl` con tu dominio real (canonical, hreflang, sitemap)
 - [ ] `contact.whatsapp`, `contact.email`, `platformUrl`, `social`
 - [ ] `prices.combo` (placeholder: 649 €) e `iprem` (600 €/mes: compruébalo para el año en curso)

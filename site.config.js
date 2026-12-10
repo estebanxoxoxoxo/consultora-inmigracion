@@ -7,9 +7,9 @@
  * ─────────────────────────────────────────────────────────────
  */
 module.exports = {
-  // [NOMBRE DE LA MARCA] — nombre provisional, cámbialo aquí
+  // [NOMBRE DE LA MARCA] — se usa en todo el sitio (logo, títulos, metadatos, footer, JSON-LD)
   brand: {
-    name: 'Bienvenidos a Madrid',
+    name: 'Tu llegada a Madrid',
     tagline: 'Llegada y primera residencia',
   },
 
